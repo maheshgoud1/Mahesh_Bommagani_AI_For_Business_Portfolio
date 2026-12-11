@@ -26,4 +26,4 @@ I used Generative AI tools, including ChatGPT and Gemini, to support my learning
 
 ## Link to the Project Notebooks<br>
 
-[Link to Project on Google](https://drive.google.com/drive/folders/1-XXk9N5E8TWKEp9yOlA-E_oAjC7zV5U4)<br>
+[View All Seven Machine Learning Projects – Google Drive](https://drive.google.com/drive/folders/1-XXk9N5E8TWKEp9yOlA-E_oAjC7zV5U4)<br>
