@@ -12,7 +12,7 @@ The classification, SVM, and decision tree modules introduced different approach
 
 ## AI Statement<br>
 
-Generative AI served as a supporting tool in preparing my machine learning portfolio. I used ChatGPT to summarize the key concepts covered in my projects, organize my assignments, and improve the clarity of my reflection and technical documentation. This helped me communicate the machine learning methods and skills demonstrated throughout the course in a professional format. The portfolio presents my existing project files and results, with AI assistance focused on documentation and presentation rather than generating new experimental results.<br>
+I used Generative AI (ChatGPT) to support the review and presentation of my machine learning projects. It assisted me in summarizing the concepts covered across the seven projects, explaining the significance of model evaluation and hyperparameter tuning results in my machine learning review, and connecting the machine learning techniques to practical business applications. I also used ChatGPT to organize my completed assignments and improve the clarity and structure of my project documentation and reflection. This helped me present my existing coursework and technical results in a clear, organized, and professional manner.<br>
 
 ## Projects Completed in This Course<br>
 
