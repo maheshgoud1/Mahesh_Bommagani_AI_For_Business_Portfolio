@@ -12,7 +12,7 @@ The classification, SVM, and decision tree modules introduced different approach
 
 ## AI Statement<br>
 
-I used ChatGPT to help organize my existing course assignments into a Google Drive portfolio, prepare the reflection and README, and check the portfolio against the Module 8 rubric. Generative AI helped improve the organization and presentation of my work. The project artifacts included in this portfolio are my existing course assignments. I am responsible for reviewing the portfolio content, ensuring that it accurately represents my work, and following the course's academic integrity requirements.<br>
+Generative AI served as a supporting tool in preparing my machine learning portfolio. I used ChatGPT to summarize the key concepts covered in my projects, organize my assignments, and improve the clarity of my reflection and technical documentation. This helped me communicate the machine learning methods and skills demonstrated throughout the course in a professional format. The portfolio presents my existing project files and results, with AI assistance focused on documentation and presentation rather than generating new experimental results.<br>
 
 ## Projects Completed in This Course<br>
 
