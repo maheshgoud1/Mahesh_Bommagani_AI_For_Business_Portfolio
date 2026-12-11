@@ -12,7 +12,7 @@ The classification, SVM, and decision tree modules introduced different approach
 
 ## AI Statement<br>
 
-I used Generative AI (ChatGPT) to support the review and presentation of my machine learning projects. It assisted me in summarizing the concepts covered across the seven projects, explaining the significance of model evaluation and hyperparameter tuning results in my machine learning review, and connecting the machine learning techniques to practical business applications. I also used ChatGPT to organize my completed assignments and improve the clarity and structure of my project documentation and reflection. This helped me present my existing coursework and technical results in a clear, organized, and professional manner.<br>
+I used Generative AI (ChatGPT and Gemini) to support the review and presentation of my machine learning projects. It assisted me in summarizing the concepts and debugging, and in providing an in-depth explanation covered across the seven projects, explaining the significance of model evaluation and hyperparameter tuning results in my machine learning review, and connecting the machine learning techniques to practical business applications. I also used ChatGPT to organize my completed assignments and improve the clarity and structure of my project documentation and reflection. This helped me present my existing coursework and technical results in a clear, organized, and professional manner.<br>
 
 ## Projects Completed in This Course<br>
 
